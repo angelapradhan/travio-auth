@@ -58,7 +58,7 @@ export default function RegisterForm() {
           <p className="text-red-600 text-[11px] mt-0.5">
             {errors.fullName.message}
           </p>
-        )}
+        )} 
       </div>
 
       {/* Email */}
